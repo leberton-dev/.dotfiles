@@ -13,9 +13,6 @@ eval "$(starship init zsh)"
 [[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
 
 unset DOTFILES_DIR
-export PYENV_ROOT="$HOME/.pyenv"
-[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
-eval "$(pyenv init - zsh)"
 
 # Load Homebrew config script
 source $HOME/.brewconfig.zsh
