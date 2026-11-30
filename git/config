@@ -5,24 +5,8 @@
 [core]
 	editor = nvim
 
-[advice]
-	addEmptyPathspec = false
-	pushNonFastForward = false
-	statusHints = false
-
-[url "git@github.com:TheLeBerton/"]
-	insteadOf = "cj:"
-
-[url "git@github.com"]
-	insteadOf = "gh:"
-
 [init]
 	defaultBranch = master
-
-[status]
-	branch = true
-	showStash = true
-	showUntrackedFiles = all
 
 [diff]
 	tool = nvim_difftool
@@ -30,38 +14,14 @@
 [difftool "nvim_difftool"]
 	cmd = nvim -c \"packadd nvim.difftool\" -c \"DiffTool $LOCAL $REMOTE\"
 
-[pager]
-	diff = diff-so-fancy | less --tabs=4 -RF
-
-[diff-so-fancy]
-	markEmptyLines = false
-
-[interactive]
-	diffFilter = diff-so-fancy --patch
-	singlekey = true
-
 [log]
 	abbrevCommit = true
-	graphColors = blue,yellow,cyan,magenta,green,red
-
-[color "decorate"]
-	HEAD = red
-	branch = blue
-	tag = yellow
-	remoteBranch = magenta
-
-[color "branch"]
-	current = magenta
-	local = default
-	remote = yellow
-	upstream = green
-	plain = blue
-
-[branch]
-	sort = -committerdate
-
-[tag]
-	sort = -taggerdate
 
 [commit]
-	template = ~/.dotfiles/git/.gitmessage.txt
+	template = ~/.gitmessage.txt
+
+[pull]
+	ff = false
+
+[merge]
+	ff = false
