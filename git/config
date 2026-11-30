@@ -3,10 +3,7 @@
 	email = theleberton@gmail.com
 
 [core]
-	compression = 9
-	whitespace = error
-	preloadindex = true
-	pager = less
+	editor = nvim
 
 [advice]
 	addEmptyPathspec = false
