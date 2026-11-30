@@ -17,5 +17,5 @@ for keymap in viins vicmd; do
 	bindkey -M $keymap '^[[OB' down-line-or-beginning-search
 done
 
-bindkey -M vicmd 'k' up-line-down-search
-bindkey -M vicmd 'j' down-line-down-search
+bindkey -M vicmd 'k' up-line-or-beginning-search
+bindkey -M vicmd 'j' down-line-or-beginning-search
