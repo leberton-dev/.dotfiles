@@ -1,6 +1,8 @@
 [user]
-	name = TheLeBerton
 	email = theleberton@gmail.com
+
+[include]
+	path = ~/.config/git/config.local
 
 [core]
 	editor = nvim
@@ -18,7 +20,7 @@
 	abbrevCommit = true
 
 [commit]
-	template = ~/.gitmessage.txt
+	template = ~/.config/git/message
 
 [pull]
 	ff = false
