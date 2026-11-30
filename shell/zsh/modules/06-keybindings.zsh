@@ -19,9 +19,9 @@ zle -N down-line-or-beginning-search
 
 for keymap in viins vicmd; do
 	bindkey -M $keymap '^[[A' up-line-or-beginning-search
-	bindkey -M $keymap '^[[OA' up-line-or-beginning-search
+	bindkey -M $keymap '^[OA' up-line-or-beginning-search
 	bindkey -M $keymap '^[[B' down-line-or-beginning-search
-	bindkey -M $keymap '^[[OB' down-line-or-beginning-search
+	bindkey -M $keymap '^[OB' down-line-or-beginning-search
 done
 
 bindkey -M vicmd 'k' up-line-or-beginning-search
