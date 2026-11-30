@@ -1,23 +1,18 @@
-# Title: Summary, imperative, start upper case, don't end with a period
-# No more than 50 chars. #### 50 chars is here:  #
+# type(subsystem): description                    # 40
 
-# Remember blank line between title and body.
+### Types
+# feat: A new feature
+# fix: A bug fix
+# docs: Documentation only changes
+# build: Changes that affect the build system or external dependencies
+# ci: Changes to our CI configuration files and scripts
+# perf: A code change that improves performance
+# refactor: A code change that neither fixes a bug nor adds a feature
+# style: Changes that do not affect the meaning of the code
+# test: Adding missing tests or correcting existing tests
 
-# Body: Explain *what* and *why* (not *how*). Include task ID (Jira issue).
-# Wrap at 72 chars. ################################## which is here:  #
+# [optional body]
+# Explain *what* and *why* (not *how*).           # 40
 
-
-# At the end: Include Co-authored-by for all contributors. 
-# Include at least one empty line before it. Format: 
-# Co-authored-by: name <user@users.noreply.github.com>
-#
-# How to Write a Git Commit Message:
-# https://chris.beams.io/posts/git-commit/
-#
-# 1. Separate subject from body with a blank line
-# 2. Limit the subject line to 50 characters
-# 3. Capitalize the subject line
-# 4. Do not end the subject line with a period
-# 5. Use the imperative mood in the subject line
-# 6. Wrap the body at 72 characters
-# 7. Use the body to explain what and why vs. how
+# [optional footer]
+# BREAKING CHANGE:                                # 40
