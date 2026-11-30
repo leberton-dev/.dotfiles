@@ -3,7 +3,14 @@
 bindkey -v
 
 if [[ -n "$SCRIPTS" && -f "$SCRIPTS/utils/tmux-sessionizer" ]]; then
-	bindkey -s '^f' "$SCRIPTS/utils/tmux-sessionizer\n"
+	_tmux_sessionizer() {
+		zle -I
+		"$SCRIPTS/utils/tmux-sessionizer" </dev/tty
+		zle reset-prompt
+	}
+	zle -N _tmux_sessionizer
+	bindkey -M viins '^f' _tmux_sessionizer
+	bindkey -M vicmd '^f' _tmux_sessionizer
 fi
 
 autoload -Uz up-line-or-beginning-search down-line-or-beginning-search
