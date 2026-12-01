@@ -29,10 +29,6 @@ source = "shell/zsh/.zshrc"
 dest = "~/.zshrc"
 
 [[modules.zsh.links]]
-source = "shell/zsh/.zprofile"
-dest = "~/.zprofile"
-
-[[modules.zsh.links]]
 source = "shell/starship/starship.toml"
 dest = "~/.config/starship/starship.toml"
 

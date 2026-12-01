@@ -4,12 +4,8 @@ if command -v fzf &>/dev/null; then
 	source <(fzf --zsh)
 fi
 
-if [[ $IS_MAC -eq 1 ]]; then
-	BREW_PREFIX="/opt/homebrew"
-elif [[ $IS_42 -eq 1 ]]; then
+if [[ $IS_42 -eq 1 ]]; then
 	BREW_PREFIX="$HOME/.brew"
-elif [[ $IS_ASAHI -eq 1 ]]; then
-	BREW_PREFIX="opt/homebrew"
 else
 	if [[ -d "/home/linuxbrew/.linuxbrew" ]]; then
 		BREW_PREFIX="/home/linuxbrew/.linuxbrew"
