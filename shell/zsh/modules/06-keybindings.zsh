@@ -4,9 +4,8 @@ bindkey -v
 
 if [[ -f "$HOME/.local/bin/tmux-sessionizer" ]]; then
 	_tmux_sessionizer() {
-		zle -I
-		"$HOME/.local/bin/tmux-sessionizer" </dev/tty
-		zle reset-prompt
+		BUFFER="tmux-sessionizer"
+		zle accept-line
 	}
 	zle -N _tmux_sessionizer
 	bindkey -M viins '^f' _tmux_sessionizer
