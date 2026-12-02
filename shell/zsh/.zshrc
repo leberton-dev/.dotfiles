@@ -16,10 +16,3 @@ unset DOTFILES_DIR
 
 # Load Homebrew config script
 source $HOME/.brewconfig.zsh
-
-
-# For Ubuntu
-export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
-
-# go
-export PATH="$PATH:$HOME/go/bin"
