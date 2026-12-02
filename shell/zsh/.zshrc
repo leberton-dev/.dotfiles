@@ -13,6 +13,3 @@ eval "$(starship init zsh)"
 [[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
 
 unset DOTFILES_DIR
-
-# Load Homebrew config script
-source $HOME/.brewconfig.zsh
