@@ -1,8 +1,6 @@
 #!/usr/bin/env zsh
 
-DOTFILES_DIR="$HOME/.dotfiles"
-
-for module in "$DOTFILES_DIR"/shell/zsh/modules/*.zsh; do
+for module in "$HOME"/.dotfiles/shell/zsh/modules/*.zsh; do
 	if [[ -r "$module" ]]; then
 		source "$module"
 	fi
@@ -11,15 +9,3 @@ done
 eval "$(starship init zsh)"
 
 [[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
-
-unset DOTFILES_DIR
-
-# Load Homebrew config script
-source $HOME/.brewconfig.zsh
-
-
-# For Ubuntu
-export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
-
-# go
-export PATH="$PATH:$HOME/go/bin"

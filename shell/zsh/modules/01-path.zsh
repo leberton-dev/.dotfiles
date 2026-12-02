@@ -1,19 +1,24 @@
 #!/usr/bin/env zsh
 
-export PATH="$HOME/.local/bin:$HOME/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
+add_dir_to_path() {
+	local dir_path="$1"
+	[[ -d "$dir_path" ]] && path+=("$dir_path")
+}
 
-if [[ $OS = "linux" ]]; then
-	if [[ $IS_42 -eq 1 ]]; then
-		export PATH="$HOME/.brew/bin:$PATH"
-		[[ -f "$HOME/.brewconfig.zsh" ]] && source "$HOME/.brewconfig.zsh"
-	else
-		export PATH="/home/linuxbrew/.linuxbrew/bin:$PATH"
-		export PATH="/home/leberton/.cargo/bin:$PATH"
-	fi
-	if [[ $LINUX_DISTRO = "ubuntu" ]]; then
-		export PATH="/snap/bin:$PATH"
-	fi
+load_zsh_script() {
+	local file_path="$1"
+	[[ -f "$file_path" ]] && source "$file_path"
+}
+
+add_dir_to_path "$HOME/.local/bin"
+add_dir_to_path "/opt/nvim-linux-x86_64/bin"
+add_dir_to_path "$HOME/go/bin"
+
+if [[ $IS_42 -eq 1 ]]; then
+	add_dir_to_path "$HOME/.brew/bin"
+	load_zsh_script "$HOME/.brewconfig.zsh"
 fi
 
 export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
+
 typeset -aU path
