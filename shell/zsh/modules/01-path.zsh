@@ -13,6 +13,7 @@ load_zsh_script() {
 add_dir_to_path "$HOME/.local/bin"
 add_dir_to_path "/opt/nvim-linux-x86_64/bin"
 add_dir_to_path "$HOME/go/bin"
+add_dir_to_path "$HOME/.cargo/bin"
 
 if [[ $IS_42 -eq 1 ]]; then
 	add_dir_to_path "$HOME/.brew/bin"
