@@ -2,10 +2,10 @@
 
 bindkey -v
 
-if [[ -n "$SCRIPTS" && -f "$SCRIPTS/utils/tmux-sessionizer" ]]; then
+if [[ -f "$HOME/.local/bin/tmux-sessionizer" ]]; then
 	_tmux_sessionizer() {
 		zle -I
-		"$SCRIPTS/utils/tmux-sessionizer" </dev/tty
+		"$HOME/.local/bin/tmux-sessionizer" </dev/tty
 		zle reset-prompt
 	}
 	zle -N _tmux_sessionizer

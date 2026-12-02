@@ -1,7 +1,5 @@
 #!/usr/bin/env zsh
 
-export SCRIPTS="$HOME/.dotfiles/scripts"
-
 export IS_42=0
 export LINUX_DISTRO=""
 
