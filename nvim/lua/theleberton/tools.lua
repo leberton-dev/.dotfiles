@@ -13,6 +13,7 @@ require('overseer').setup()
 vim.g.compile_mode = {
 	default_command = "",
 	ansi_color = { kind = "render" },
+	focus_compilation_buffer = true,
 }
 
 vim.keymap.set('n', '<leader>or', '<CMD>OverseerRun<CR>', { desc = 'Run task' })
