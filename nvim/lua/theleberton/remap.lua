@@ -9,10 +9,17 @@ vim.keymap.set('n', '-', '<CMD>Oil<CR>', { desc = "Open parent directory" })
 
 vim.keymap.set('n', '<leader>u', '<CMD>Undotree<CR>', { desc = "Toggle Undotree" })
 
+local compile_command = ""
+
 vim.keymap.set('n', '<C-c>', function()
-	vim.ui.input({ prompt = "Compile command: ", completion = "shellcmd" }, function(cmd)
+	vim.ui.input({
+		prompt = "Compile command: ",
+		default = compile_command,
+		completion = "shellcmd",
+	}, function(cmd)
 		if not cmd or cmd == "" then return end
-		vim.cmd("!" .. cmd)
+		compile_command = cmd
+		vim.cmd("botright split | terminal " .. cmd)
 	end)
 end, { desc = "Run a command" })
 
