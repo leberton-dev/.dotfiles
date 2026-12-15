@@ -9,6 +9,13 @@ vim.keymap.set('n', '<leader>qd', function() require('persistence').stop() end, 
 -- Tasks
 require('overseer').setup()
 
+-- compile mode (Emacs M-x compile)
+vim.g.compile_mode = {
+	default_command = "",
+	ansi_color = { kind = "render" },
+	focus_compilation_buffer = true,
+}
+
 vim.keymap.set('n', '<leader>or', '<CMD>OverseerRun<CR>', { desc = 'Run task' })
 vim.keymap.set('n', '<leader>ot', '<CMD>OverseerToggle<CR>', { desc = 'Toggle task list' })
 
