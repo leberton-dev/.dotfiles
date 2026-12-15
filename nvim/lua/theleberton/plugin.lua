@@ -53,6 +53,13 @@ vim.pack.add({
 	-- Tasks (make)
 	{ src = 'https://github.com/stevearc/overseer.nvim' },
 
+	-- compile mode (Emacs M-x compile)
+	{
+		src = 'https://github.com/ej-shafran/compile-mode.nvim',
+		version = vim.version.range('5.*'),
+	},
+	{ src =  'https://github.com/m00qek/baleia.nvim', version = 'v1.3.0'},
+
 	-- UI
 	{ src = 'https://github.com/nvim-tree/nvim-web-devicons' },
 	{ src = 'https://github.com/nvim-lualine/lualine.nvim' },
