@@ -34,6 +34,8 @@ vim.opt.winblend = 0				-- floating window transparency
 vim.opt.winborder = "rounded"		-- flating window style
 vim.opt.conceallevel = 0			-- do not hide markup
 vim.opt.concealcursor = ""			-- do not hide cursorline in markup
+vim.opt.splitbelow = true			-- decide direction of horizontal splits
+vim.opt.splitright = true			-- decide direction of vertical splits
 
 local undodir = vim.fn.expand("$HOME/.vim/undodir")
 if vim.fn.isdirectory(undodir) == 0 then
