@@ -9,6 +9,13 @@ vim.keymap.set('n', '-', '<CMD>Oil<CR>', { desc = "Open parent directory" })
 
 vim.keymap.set('n', '<leader>u', '<CMD>Undotree<CR>', { desc = "Toggle Undotree" })
 
+vim.keymap.set('n', '<C-c>', function()
+	vim.ui.input({ prompt = "Compile command: ", completion = "shellcmd" }, function(cmd)
+		if not cmd or cmd == "" then return end
+		vim.cmd("!" .. cmd)
+	end)
+end, { desc = "Run a command" })
+
 -- vim.keymap.set('n', '<C-f>', ':find ', { desc = "Find files" })
 -- vim.keymap.set('n', '<C-g>', ':grep! ', { desc = "Grep files" })
 -- vim.keymap.set('n', '<C-s>', function()
