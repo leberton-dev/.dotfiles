@@ -11,7 +11,6 @@ vim.pack.add({
 
 	-- TreeSitter
 	{ src = 'https://github.com/nvim-treesitter/nvim-treesitter' },
-	{ src = 'https://github.com/nvim-treesitter/nvim-treesitter-context' },
 
 	-- Oil
 	{ src = 'https://github.com/stevearc/oil.nvim' },
@@ -28,9 +27,6 @@ vim.pack.add({
 
 	-- Markdown view
 	{ src = 'https://github.com/OXY2DEV/markview.nvim' },
-
-	-- hlslens ( better glance at matched informations )
-	{ src = 'https://github.com/kevinhwang91/nvim-hlslens' },
 
 	-- autopairs
 	{ src = 'https://github.com/windwp/nvim-autopairs' },
@@ -52,8 +48,6 @@ vim.pack.add({
 	{ src = 'https://github.com/nvim-tree/nvim-web-devicons' },
 	{ src = 'https://github.com/nvim-lualine/lualine.nvim' },
 	{ src = 'https://github.com/rachartier/tiny-inline-diagnostic.nvim' },
-	{ src = 'https://github.com/karb94/neoscroll.nvim' },
-	{ src = 'https://github.com/sphamba/smear-cursor.nvim' },
 })
 
 vim.cmd 'packadd nvim.undotree'
@@ -71,5 +65,4 @@ require('which-key').setup()
 require('todo').setup()
 
 require('nvim-autopairs').setup()
-require('hlslens').setup()
 require('tabout').setup()
