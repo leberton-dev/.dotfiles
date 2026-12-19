@@ -3,16 +3,11 @@ vim.pack.add({
 	{ src = 'https://github.com/folke/tokyonight.nvim' },
 	{ src = 'https://github.com/jacoborus/tender.vim' },
 	{ src = 'https://github.com/webhooked/kanso.nvim' },
+	{ src = 'https://github.com/blazkowolf/gruber-darker.nvim' },
 
 	{ src = 'https://github.com/neovim/nvim-lspconfig' },
 	{ src = 'https://github.com/folke/which-key.nvim' },
 	{ src = 'https://github.com/pablopunk/todo.nvim' },
-
-	-- blink cmp
-	{
-		src = 'https://github.com/saghen/blink.cmp',
-		version = vim.version.range('1.*')
-	},
 
 	-- TreeSitter
 	{ src = 'https://github.com/nvim-treesitter/nvim-treesitter' },
@@ -68,13 +63,9 @@ vim.pack.add({
 	{ src = 'https://github.com/sphamba/smear-cursor.nvim' },
 })
 
-require('kanso').setup({
-	transparent = true,
-})
-
 vim.cmd 'packadd nvim.undotree'
 vim.cmd 'packadd! termdebug'
-vim.cmd 'colorscheme kanso-zen'
+vim.cmd 'colorscheme gruber-darker'
 
 require('oil').setup({
 	win_options = {
