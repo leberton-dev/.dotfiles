@@ -5,7 +5,7 @@ DEV="$HOME/dev"
 if [[ $# -eq 1 ]]; then
     selected=$1
 else
-	selected=$( (echo "$HOME/.dotfiles"; find $DEV/lab $DEV/42 $DEV/playground $DEV/tools \
+	selected=$( (echo "$HOME/.dotfiles"; find $DEV/projects $DEV/42 $DEV/playground $DEV/ext \
 		-mindepth 1 -maxdepth 1 -type d) | fzf )
 fi
 
