@@ -5,7 +5,6 @@ vim.pack.add({
 	{ src = 'https://github.com/webhooked/kanso.nvim' },
 	{ src = 'https://github.com/blazkowolf/gruber-darker.nvim' },
 
-	{ src = 'https://github.com/neovim/nvim-lspconfig' },
 	{ src = 'https://github.com/folke/which-key.nvim' },
 	{ src = 'https://github.com/pablopunk/todo.nvim' },
 
@@ -45,7 +44,6 @@ vim.pack.add({
 
 	-- UI
 	{ src = 'https://github.com/nvim-tree/nvim-web-devicons' },
-	{ src = 'https://github.com/rachartier/tiny-inline-diagnostic.nvim' },
 })
 
 vim.cmd 'packadd nvim.undotree'

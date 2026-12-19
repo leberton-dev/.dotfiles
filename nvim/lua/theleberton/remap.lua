@@ -21,9 +21,6 @@ vim.keymap.set('n', '<C-s>', function()
 	vim.cmd('grep! -w ' .. vim.fn.shellescape(vim.fn.expand('<cword>')))
 end, { desc = 'Grep under cursor' })
 
-vim.keymap.set({ 'n', 'v' }, '<leader>ca', vim.lsp.buf.code_action, { desc = 'LSP code action' })
-vim.keymap.set('n', '<leader>ff', vim.lsp.buf.format, { desc = 'Format current file' })
-
 -- Harpoon
 local harpoon_mark = require("harpoon.mark")
 local harpoon_ui = require("harpoon.ui")

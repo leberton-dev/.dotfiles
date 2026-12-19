@@ -1,9 +1,7 @@
 vim.g.mapleader = " "
 require("theleberton.option")
 require("theleberton.plugin")
-require("theleberton.lsp")
 require("theleberton.remap")
-require('theleberton.ui')
 require('theleberton.statusline')
 require('theleberton.find')
 require('theleberton.treesitter')
