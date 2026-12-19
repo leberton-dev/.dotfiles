@@ -1,40 +1,12 @@
 vim.pack.add({
-	{ src = 'https://github.com/rose-pine/neovim' },
-	{ src = 'https://github.com/folke/tokyonight.nvim' },
-	{ src = 'https://github.com/jacoborus/tender.vim' },
-	{ src = 'https://github.com/webhooked/kanso.nvim' },
 	{ src = 'https://github.com/blazkowolf/gruber-darker.nvim' },
-
 	{ src = 'https://github.com/folke/which-key.nvim' },
-	{ src = 'https://github.com/pablopunk/todo.nvim' },
-
-	-- TreeSitter
-	{ src = 'https://github.com/nvim-treesitter/nvim-treesitter' },
-
 	-- Oil
 	{ src = 'https://github.com/stevearc/oil.nvim' },
 	{ src = 'https://github.com/refractalize/oil-git-status.nvim',        config = true },
-
+	-- Git (neogit needs pleany)
 	{ src = 'https://github.com/nvim-lua/plenary.nvim' },
-
-	-- Harpoon
-	{ src = 'https://github.com/theprimeagen/harpoon' },
-
-	-- Git
 	{ src = 'https://github.com/NeogitOrg/neogit' },
-
-	-- Markdown view
-	{ src = 'https://github.com/OXY2DEV/markview.nvim' },
-
-	-- autopairs
-	{ src = 'https://github.com/windwp/nvim-autopairs' },
-
-	-- tabout (tabout from parentheses, quotes, and similar context)
-	{ src = 'https://github.com/abecodes/tabout.nvim' },
-
-	-- Sessions
-	{ src = 'https://github.com/folke/persistence.nvim' },
-
 	-- compile mode (Emacs M-x compile)
 	{
 		src = 'https://github.com/ej-shafran/compile-mode.nvim',
@@ -56,9 +28,4 @@ require('oil').setup({
 	}
 })
 require('oil-git-status').setup()
-
 require('which-key').setup()
-require('todo').setup()
-
-require('nvim-autopairs').setup()
-require('tabout').setup()
