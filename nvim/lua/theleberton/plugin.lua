@@ -19,7 +19,6 @@ vim.pack.add({
 })
 
 vim.cmd 'packadd nvim.undotree'
-vim.cmd 'packadd! termdebug'
 vim.cmd 'colorscheme gruber-darker'
 
 require('oil').setup({
@@ -29,3 +28,12 @@ require('oil').setup({
 })
 require('oil-git-status').setup()
 require('which-key').setup()
+require('neogit').setup({
+	kind = 'replace',          -- open in the current window, like magit
+})
+-- compile mode (Emacs M-x compile)
+vim.g.compile_mode = {
+	default_command = "",
+	ansi_color = { kind = "render" },
+	focus_compilation_buffer = true,
+}

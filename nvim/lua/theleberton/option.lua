@@ -26,7 +26,9 @@ vim.opt.cmdheight = 1				-- single line command line
 -- vim.opt.autocomplete = false		-- show a completion menu as you type
 vim.opt.completeopt = "fuzzy,menuone,noselect,popup" -- completion options
 vim.opt.complete = '.,w,b,u'
-vim.opt.showmode = true				-- do not show the mode, instead have it in the statusline
+vim.opt.showmode = true
+vim.opt.laststatus = 3
+vim.opt.statusline = ' %f %m%r%= %y %l:%c %P '
 vim.opt.pumheight = 10				-- popup menu height
 vim.opt.pumblend = 10				-- popup menu transparency
 vim.opt.pumborder = "rounded"		-- popup border style
@@ -48,7 +50,6 @@ vim.opt.swapfile = false			-- do not create a swapfile
 vim.opt.undofile = true				-- do create an undofile
 
 require("vim._core.ui2").enable({})
-
 
 vim.opt.grepprg = 'rg --vimgrep --smart-case'
 vim.opt.grepformat = '%f:%l:%c:%m'
