@@ -1,3 +1,5 @@
+require('neogit').setup()
+
 require('gitsigns').setup({
 	current_line_blame_opts = { delay = 300 },
 	on_attach = function(buf)

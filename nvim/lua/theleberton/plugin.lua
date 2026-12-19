@@ -23,6 +23,7 @@ vim.pack.add({
 
 	-- Git
 	{ src = 'git@github.com:lewis6991/gitsigns.nvim.git' },
+	{ src = 'https://github.com/NeogitOrg/neogit' },
 
 	-- Markdown view
 	{ src = 'https://github.com/OXY2DEV/markview.nvim' },
