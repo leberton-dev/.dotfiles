@@ -1,6 +1,6 @@
 vim.keymap.set('n', '-', '<CMD>Oil<CR>', { desc = "Open parent directory" })
 
-vim.keymap.set('n', '<leader>u', '<CMD>Undotree<CR>', { desc = "Toggle Undotree" })
+vim.keymap.set('n', '<C-c>u', '<CMD>Undotree<CR>', { desc = "Toggle Undotree" })
 
 vim.keymap.set('n', '<C-c>c', '<CMD>Compile<CR>',   { desc = "Compile" })
 vim.keymap.set('n', '<C-c>r', '<CMD>Recompile<CR>', { desc = "Recompile" })
