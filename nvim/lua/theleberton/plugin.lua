@@ -22,7 +22,6 @@ vim.pack.add({
 	{ src = 'https://github.com/theprimeagen/harpoon' },
 
 	-- Git
-	{ src = 'git@github.com:lewis6991/gitsigns.nvim.git' },
 	{ src = 'https://github.com/NeogitOrg/neogit' },
 
 	-- Markdown view
