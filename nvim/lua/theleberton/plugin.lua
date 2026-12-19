@@ -45,9 +45,6 @@ vim.pack.add({
 	-- Sessions
 	{ src = 'https://github.com/folke/persistence.nvim' },
 
-	-- Tasks (make)
-	{ src = 'https://github.com/stevearc/overseer.nvim' },
-
 	-- compile mode (Emacs M-x compile)
 	{
 		src = 'https://github.com/ej-shafran/compile-mode.nvim',
