@@ -45,7 +45,6 @@ vim.pack.add({
 
 	-- UI
 	{ src = 'https://github.com/nvim-tree/nvim-web-devicons' },
-	{ src = 'https://github.com/nvim-lualine/lualine.nvim' },
 	{ src = 'https://github.com/rachartier/tiny-inline-diagnostic.nvim' },
 })
 
